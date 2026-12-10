@@ -6,10 +6,12 @@
 </p>
 <h3 align="center">💻 Développeur web e-commerce · Bordeaux</h3>
 <p align="center">
+  <sub>🇬🇧 <i>E-commerce web developer based in Bordeaux, France. I build WordPress, PrestaShop and Shopify stores, plus open-source plugins focused on performance, SEO and compliance.</i></sub>
+</p>
+<p align="center">
   <em>« Le développement, ce n'est pas une compétition de mémoire.<br/>C'est une capacité à résoudre des problèmes. »</em>
 </p>
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=lucas-tsl&label=Vues%20du%20profil&color=8B5CF6&style=flat-square" alt="Nombre de vues du profil" />
   <img src="https://img.shields.io/badge/Focus-Web%20%26%20e--commerce-8B5CF6?style=flat-square" alt="Focus : web et e-commerce" />
   <img src="https://img.shields.io/badge/Stack-WordPress%20%7C%20PrestaShop%20%7C%20Shopify-A855F7?style=flat-square" alt="Stack : WordPress, PrestaShop, Shopify" />
   <img src="https://img.shields.io/badge/J'apprends-%F0%9F%87%AF%F0%9F%87%B5%20le%20japonais-EC4899?style=flat-square" alt="J'apprends le japonais" />
