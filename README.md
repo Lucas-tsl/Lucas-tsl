@@ -119,7 +119,7 @@
     <td width="42%" valign="top">
       <h3 align="center">💜 Langages</h3>
       <p align="center">
-        <img src="https://github-readme-stats-lucastsl.vercel.app/api/top-langs/?username=lucas-tsl&layout=compact&theme=tokyonight&hide_border=true&bg_color=1A1B27&title_color=8B5CF6&langs_count=8" alt="Langages les plus utilisés" />
+        <img src="https://github-readme-stats-lucastsl.vercel.app/api/top-langs/?username=lucas-tsl&hide=html,jupyter%20notebook&layout=compact&theme=tokyonight&hide_border=true&bg_color=1A1B27&title_color=8B5CF6&langs_count=8" alt="Langages les plus utilisés" />
       </p>
     </td>
     <td width="58%" valign="top">
