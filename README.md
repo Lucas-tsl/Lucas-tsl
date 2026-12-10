@@ -120,6 +120,35 @@
 </table>
 <br/>
 
+<h2 align="center">🤖 Data &amp; IA</h2>
+<p align="center"><sub>Projets du Master Data &amp; IA (Nexa Digital School), en lien avec mon alternance e-commerce.</sub></p>
+<table align="center">
+  <tr>
+    <th>Projet</th><th>Outils</th><th>En bref</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Lucas-tsl/dia-project"><b>Prédiction de l'abandon de panier</b></a></td>
+    <td>Python · XGBoost · scikit-learn</td>
+    <td>Cas Groupe NOVI : pipeline reproductible, XGBoost comparé à des modèles de référence, tableau de bord. Données simulées, limites expliquées.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Lucas-tsl/database-performance-analysis"><b>Performance des bases de données</b></a></td>
+    <td>PostgreSQL · MongoDB · SQL</td>
+    <td>Schéma, génération de gros volumes, analyse des requêtes avec EXPLAIN, optimisation par index.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Lucas-tsl/NLP_EXAM"><b>Analyse NLP</b></a></td>
+    <td>Python · NLP</td>
+    <td>Analyse textuelle d'un rapport IoT et d'un communiqué de crise, classification TECH / NON_TECH.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Lucas-tsl/tsa-first-usecase"><b>Traitement du signal audio</b></a></td>
+    <td>Python · Librosa</td>
+    <td>Analyse fréquentielle de signaux audio.</td>
+  </tr>
+</table>
+<br/>
+
 <!-- ============================================================= -->
 <!--          LIGNE 2 : Top langages  |  Régularité                -->
 <!-- ============================================================= -->
