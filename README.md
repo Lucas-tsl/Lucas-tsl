@@ -2,19 +2,23 @@
 <!--                    BANNIÈRE ANIMÉE                            -->
 <!-- ============================================================= -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&height=80&lines=Salut+%F0%9F%91%8B+moi+c'est+Lucas+Troteseil;PHP+%7C+JavaScript+%7C+E-commerce;Toujours+en+train+d'apprendre+%F0%9F%9A%80" alt="Salut, moi c'est Lucas Troteseil : PHP, JavaScript, e-commerce" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&height=80&lines=Salut+%F0%9F%91%8B+moi+c'est+Lucas+Troteseil;Chef+de+projet+Data+%26+IA;D%C3%A9veloppeur+web+e-commerce;Toujours+en+train+d'apprendre+%F0%9F%9A%80" alt="Salut, moi c'est Lucas Troteseil : chef de projet Data &amp; IA et développeur web e-commerce" />
 </p>
-<h3 align="center">💻 Développeur web e-commerce · Bordeaux</h3>
+<h3 align="center">💻 Chef de projet Data &amp; IA · Développeur web e-commerce · Bordeaux</h3>
 <p align="center">
-  <sub>🇬🇧 <i>E-commerce web developer based in Bordeaux, France. I build WordPress, PrestaShop and Shopify stores, plus open-source plugins focused on performance, SEO and compliance.</i></sub>
+  <sub>🇬🇧 <i>Data &amp; AI project manager and e-commerce web developer based in Bordeaux, France (work-study at Groupe NOVI, Master's in Data &amp; AI). I build online stores and open-source plugins focused on performance, SEO and compliance.</i></sub>
 </p>
 <p align="center">
   <em>« Le développement, ce n'est pas une compétition de mémoire.<br/>C'est une capacité à résoudre des problèmes. »</em>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Web%20%26%20e--commerce-8B5CF6?style=flat-square" alt="Focus : web et e-commerce" />
+  <img src="https://img.shields.io/badge/Focus-Data%20%26%20IA%20%C2%B7%20Web%20%26%20e--commerce-8B5CF6?style=flat-square" alt="Focus : Data et IA, web et e-commerce" />
   <img src="https://img.shields.io/badge/Stack-WordPress%20%7C%20PrestaShop%20%7C%20Shopify-A855F7?style=flat-square" alt="Stack : WordPress, PrestaShop, Shopify" />
   <img src="https://img.shields.io/badge/J'apprends-%F0%9F%87%AF%F0%9F%87%B5%20le%20japonais-EC4899?style=flat-square" alt="J'apprends le japonais" />
+</p>
+<p align="center">
+  📅 <b>Disponible pour des missions ciblées</b> (refonte, audit SEO, intégration de fonctionnalité, pipeline de données)<br/>
+  💼 <b>En recherche de poste à partir de septembre 2027</b>, à la fin de mon Master · Hybride ou à distance
 </p>
 <br/>
 
@@ -26,8 +30,10 @@
     <td width="50%" valign="top">
       <h3 align="center">🎯 Actuellement</h3>
       <p align="center">
-        Je conçois, gère et optimise les sites e-commerce du
-        <b>Groupe NOVI</b> (bien-être, beauté et soins).
+        En alternance au <b>Groupe NOVI</b> comme <b>chef de projet Data &amp; IA</b> :
+        SEO technique, Core Web Vitals, accessibilité et IA appliquée sur 4 boutiques en ligne
+        (bien-être, beauté et soins).<br/><br/>
+        En parallèle : <b>Master Data &amp; IA</b> à Nexa Digital School.
       </p>
       <p align="center">
         <a href="https://lessenteursgourmandes.fr/"><img src="https://img.shields.io/badge/Les%20Senteurs%20Gourmandes-EC4899?style=for-the-badge" alt="Les Senteurs Gourmandes" /></a><br/>
@@ -49,6 +55,18 @@
 <!-- ============================================================= -->
 <!--                    PROJETS PHARES                             -->
 <!-- ============================================================= -->
+<h2 align="center">📊 En quelques chiffres</h2>
+<table align="center">
+  <tr>
+    <td align="center"><h3>+40 %</h3><sub>de trafic organique<br/>après un audit SEO technique</sub></td>
+    <td align="center"><h3>+400</h3><sub>fiches produits<br/>optimisées pour Google</sub></td>
+    <td align="center"><h3>4</h3><sub>boutiques en ligne<br/>gérées au quotidien</sub></td>
+    <td align="center"><h3>3</h3><sub>extensions publiées<br/>sur WordPress.org</sub></td>
+    <td align="center"><h3>16</h3><sub>projets déployés<br/>(open source et clients)</sub></td>
+  </tr>
+</table>
+<br/>
+
 <h2 align="center">🚀 Projets phares</h2>
 <table align="center">
   <tr>
@@ -121,7 +139,7 @@
 <table align="center">
   <tr>
     <td align="center"><b>💻 Développement web</b></td>
-    <td>PHP · JavaScript · TypeScript · HTML · CSS · Next.js · Tailwind CSS</td>
+    <td>PHP · JavaScript · TypeScript · React · Next.js · Node.js · HTML · CSS · Tailwind CSS</td>
   </tr>
   <tr>
     <td align="center"><b>🛒 E-commerce & CMS</b></td>
@@ -129,11 +147,15 @@
   </tr>
   <tr>
     <td align="center"><b>🗄️ Bases de données</b></td>
-    <td>MySQL · PostgreSQL · MongoDB</td>
+    <td>MySQL · PostgreSQL · MongoDB · Prisma</td>
+  </tr>
+  <tr>
+    <td align="center"><b>🤖 Data &amp; IA</b></td>
+    <td>Python · XGBoost · LLM (ChatGPT, Claude, GitHub Copilot) · Prompt engineering · Automatisation de workflows</td>
   </tr>
   <tr>
     <td align="center"><b>📈 Web marketing &amp; SEO</b></td>
-    <td>SEO technique · Performance web · Suite Google Web &amp; Marketing (Analytics, Tag Manager, Search Console, Merchant Center)</td>
+    <td>SEO technique · Core Web Vitals · Accessibilité (WCAG) · Suite Google Web &amp; Marketing (Analytics, Tag Manager, Search Console, Merchant Center)</td>
   </tr>
 </table>
 <br/>
@@ -151,30 +173,50 @@
 <!-- ============================================================= -->
 <!--                    PARCOURS                                   -->
 <!-- ============================================================= -->
-<h2 align="center">📚 Un parcours dans des secteurs variés</h2>
+<h2 align="center">📚 Parcours</h2>
 <table align="center">
   <tr>
-    <th>Structure</th><th>Type</th><th>Secteur</th>
+    <th>Période</th><th>Structure</th><th>Rôle</th><th>Secteur</th>
   </tr>
   <tr>
-    <td><b>Groupe NOVI</b></td><td>Entreprise</td><td>💆 Bien-être, beauté & soins</td>
+    <td>Oct. 2025 – aujourd'hui</td><td><b>Groupe NOVI</b></td><td>Chef de projet Data &amp; IA (alternance)</td><td>💆 Bien-être, beauté &amp; soins</td>
   </tr>
   <tr>
-    <td><b>Simulegal</b></td><td>Start-up</td><td>🚀 Entrepreneuriat</td>
+    <td>Sept. 2024 – sept. 2025</td><td><b>Groupe NOVI</b></td><td>Développeur web / webmaster (alternance)</td><td>💆 Bien-être, beauté &amp; soins</td>
   </tr>
   <tr>
-    <td><b>Alternatri</b></td><td>Association</td><td>♻️ Environnement & recyclage</td>
+    <td>Mai 2023 – avr. 2024</td><td><b>Alternatri 53</b></td><td>Développeur web (stage puis bénévolat)</td><td>♻️ Environnement &amp; recyclage</td>
   </tr>
   <tr>
-    <td><b>Éolane</b></td><td>Entreprise</td><td>🔌 Électronique</td>
+    <td>Juil. – août 2023</td><td><b>Éolane</b></td><td>Gestion de programmes AOI (intérim)</td><td>🔌 Électronique</td>
   </tr>
   <tr>
-    <td><b>Lilial</b></td><td>Entreprise</td><td>🏦 Banque</td>
-  </tr>
-  <tr>
-    <td><b>Hubert</b></td><td>Entreprise (SARL)</td><td>🌾 Agriculture</td>
+    <td>Juil. – août 2022</td><td><b>Lilial</b></td><td>Aide comptable (intérim)</td><td>🏦 Banque</td>
   </tr>
 </table>
+<p align="center">
+  <sub>Autres expériences : <b>Simulegal</b> (start-up, entrepreneuriat) · <b>Hubert</b> (SARL, agriculture)</sub>
+</p>
+<br/>
+
+<h2 align="center">🎓 Formation</h2>
+<table align="center">
+  <tr>
+    <td>2025 – 2027</td><td><b>Master Data &amp; Intelligence artificielle</b> (en alternance)</td><td>Nexa Digital School</td>
+  </tr>
+  <tr>
+    <td>2024 – 2025</td><td><b>Bachelor Développement web &amp; applications</b> (en alternance)</td><td>Nexa Digital School</td>
+  </tr>
+  <tr>
+    <td>2023 – 2024</td><td><b>Classe préparatoire ingénieur</b></td><td>ESAIP</td>
+  </tr>
+  <tr>
+    <td>2022 – 2024</td><td><b>BTS SIO</b> (cybersécurité, développement web, bases de données)</td><td>Lycée Chevrollier, Angers</td>
+  </tr>
+</table>
+<p align="center">
+  <sub>Certifications : Google Analytics 4 · Google Search Console · GitHub Copilot</sub>
+</p>
 <br/>
 
 <!-- ============================================================= -->
