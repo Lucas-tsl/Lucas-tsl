@@ -195,7 +195,7 @@
   </tr>
 </table>
 <p align="center">
-  <sub>Autres expériences : <b>Simulegal</b> (start-up, entrepreneuriat) · <b>Hubert</b> (SARL, agriculture)</sub>
+  <sub>Autres expériences : <b>Simulegal</b>, start-up d'un ancien juge et juriste (formations juridiques, offres de marketing social media et de création de sites WordPress) · <b>Hubert</b>, SARL agricole (castration du maïs)</sub>
 </p>
 <br/>
 
