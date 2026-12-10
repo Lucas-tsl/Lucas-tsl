@@ -84,11 +84,11 @@
   </tr>
   <tr>
     <td><a href="https://github.com/Lucas-tsl/saito-navi"><b>Saito Navi</b></a></td>
-    <td>WordPress · <a href="https://github.com/Lucas-tsl/navi-prestashop">PrestaShop</a></td>
+    <td>WordPress · <a href="https://github.com/Lucas-tsl/saito-navi-prestashop">PrestaShop</a></td>
     <td>Hub d'engagement flottant : consentement cookies (Consent Mode v2), accessibilité, mini-panier automatique.</td>
   </tr>
   <tr>
-    <td><b>Famille Saito</b></td>
+    <td rowspan="2"><a href="https://lucas-troteseil.fr/saito"><b>Famille Saito</b></a></td>
     <td>WordPress / WooCommerce</td>
     <td>
       <a href="https://github.com/Lucas-tsl/saito-swatches">Swatches</a> ·
@@ -96,6 +96,15 @@
       <a href="https://github.com/Lucas-tsl/saito-faq">FAQ</a> ·
       <a href="https://github.com/Lucas-tsl/saito-store-locator">Store locator</a> ·
       <a href="https://github.com/Lucas-tsl/saito-calendar-event">Calendar event</a>
+    </td>
+  </tr>
+  <tr>
+    <td>PrestaShop 1.7 / 8</td>
+    <td>
+      <a href="https://github.com/Lucas-tsl/saito-cache-prestashop">Cache</a> ·
+      <a href="https://github.com/Lucas-tsl/saito-ai-disclosure-prestashop">AI Disclosure</a> ·
+      <a href="https://github.com/Lucas-tsl/saito-navi-prestashop">Navi</a> ·
+      <a href="https://github.com/Lucas-tsl/saito-topbar-prestashop">Top Bar</a> <sub>(barre défilante avis + promos)</sub>
     </td>
   </tr>
   <tr>
