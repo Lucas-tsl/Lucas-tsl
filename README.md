@@ -73,7 +73,7 @@
     <th>Projet</th><th>Plateforme</th><th>En bref</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/Lucas-tsl/physiocache"><b>PhysioCache</b></a></td>
+    <td><a href="https://github.com/Lucas-tsl/saito-cache-prestashop"><b>Saito Cache</b> <sub>(ex-PhysioCache)</sub></a></td>
     <td>PrestaShop 1.7 / 8</td>
     <td>Cache de pages complet et sans dépendance : temps de réponse divisé par 10 à 20 en production, 38 tests CI.</td>
   </tr>
