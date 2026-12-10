@@ -64,7 +64,7 @@
   </tr>
   <tr>
     <td><a href="https://github.com/Lucas-tsl/saito-navi"><b>Saito Navi</b></a></td>
-    <td>WooCommerce · <a href="https://github.com/Lucas-tsl/navi-prestashop">PrestaShop</a></td>
+    <td>WordPress · <a href="https://github.com/Lucas-tsl/navi-prestashop">PrestaShop</a></td>
     <td>Hub d'engagement flottant : consentement cookies (Consent Mode v2), accessibilité, mini-panier automatique.</td>
   </tr>
   <tr>
@@ -123,15 +123,15 @@
   </tr>
   <tr>
     <td align="center"><b>🛒 E-commerce & CMS</b></td>
-    <td>WordPress / WooCommerce (Elementor, Divi) · PrestaShop · Shopify</td>
+    <td>WordPress (Elementor, Divi, WooCommerce) · PrestaShop · Shopify</td>
   </tr>
   <tr>
     <td align="center"><b>🗄️ Bases de données</b></td>
     <td>MySQL · PostgreSQL · MongoDB</td>
   </tr>
   <tr>
-    <td align="center"><b>📈 Optimisation</b></td>
-    <td>SEO technique · Performance web · Google Merchant Center</td>
+    <td align="center"><b>📈 Web marketing &amp; SEO</b></td>
+    <td>SEO technique · Performance web · Suite Google Web &amp; Marketing (Analytics, Tag Manager, Search Console, Merchant Center)</td>
   </tr>
 </table>
 <br/>
@@ -139,10 +139,10 @@
   <img src="https://skillicons.dev/icons?i=php,js,ts,html,css,nextjs,tailwind,wordpress,mysql,postgres,mongodb,python,figma,git,github&theme=dark" alt="Technologies : PHP, JavaScript, TypeScript, HTML, CSS, Next.js, Tailwind, WordPress, MySQL, PostgreSQL, MongoDB, Python, Figma, Git, GitHub" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce" />
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
   <img src="https://img.shields.io/badge/PrestaShop-DF0067?style=for-the-badge&logo=prestashop&logoColor=white" alt="PrestaShop" />
   <img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify" />
-  <img src="https://img.shields.io/badge/Google%20Merchant%20Center-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Merchant Center" />
+  <img src="https://img.shields.io/badge/Google%20Web%20%26%20Marketing-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Web &amp; Marketing" />
 </p>
 <br/>
 
