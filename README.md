@@ -28,14 +28,14 @@ Je développe des boutiques en ligne et des extensions open source, avec trois p
 
 ## Projets phares
 
-| Projet | Plateforme | En bref |
-|---|---|---|
-| [**Saito Cache**](https://github.com/Lucas-tsl/saito-cache-prestashop) | PrestaShop 1.7 / 8 | Cache de pages complet et sans dépendance : temps de réponse divisé par 10 à 20 en production |
-| [**Saito AI Disclosure**](https://github.com/Lucas-tsl/saito-ai-disclosure) | WordPress, [PrestaShop](https://github.com/Lucas-tsl/saito-ai-disclosure-prestashop) | Signalement des contenus générés par IA : icônes officielles de l'UE, détection IPTC/C2PA, registre IA |
-| [**Saito Navi**](https://github.com/Lucas-tsl/saito-navi) | WordPress, [PrestaShop](https://github.com/Lucas-tsl/saito-navi-prestashop) | Bouton flottant : cookies (Consent Mode v2), accessibilité, mini-panier automatique |
-| [**La ville du Groupe Novi**](https://lucas-troteseil.fr/ville) | Three.js, Cloudflare | Jeu 3D multijoueur dans le navigateur : quatre boutiques à visiter et leurs vrais produits. [Le code](https://github.com/Lucas-tsl/portfolio-lucas/blob/main/docs/ville/README.md) |
-| [**Sequence Studio**](https://github.com/Lucas-tsl/sequence-studio) | Navigateur | Transforme une vidéo en séquence d'images WebP pour les animations au défilement |
-| [**Portfolio**](https://github.com/Lucas-tsl/portfolio-lucas) | Next.js 15, TypeScript | Mon site : SEO technique, accessibilité et performance web |
+| Projet | En bref |
+|---|---|
+| [**Saito Cache**](https://github.com/Lucas-tsl/saito-cache-prestashop)<br><sub>PrestaShop 1.7 / 8</sub> | Cache de pages complet et sans dépendance : temps de réponse divisé par 10 à 20 en production |
+| [**Saito AI Disclosure**](https://github.com/Lucas-tsl/saito-ai-disclosure)<br><sub>WordPress, [PrestaShop](https://github.com/Lucas-tsl/saito-ai-disclosure-prestashop)</sub> | Signalement des contenus générés par IA : icônes officielles de l'UE, détection IPTC/C2PA, registre IA |
+| [**Saito Navi**](https://github.com/Lucas-tsl/saito-navi)<br><sub>WordPress, [PrestaShop](https://github.com/Lucas-tsl/saito-navi-prestashop)</sub> | Bouton flottant : cookies (Consent Mode v2), accessibilité, mini-panier automatique |
+| [**La ville du Groupe Novi**](https://lucas-troteseil.fr/ville)<br><sub>Three.js, Cloudflare</sub> | Jeu 3D multijoueur dans le navigateur : quatre boutiques à visiter et leurs vrais produits. [Le code](https://github.com/Lucas-tsl/portfolio-lucas/blob/main/docs/ville/README.md) |
+| [**Sequence Studio**](https://github.com/Lucas-tsl/sequence-studio)<br><sub>Navigateur</sub> | Transforme une vidéo en séquence d'images WebP pour les animations au défilement |
+| [**Portfolio**](https://github.com/Lucas-tsl/portfolio-lucas)<br><sub>Next.js 15, TypeScript</sub> | Mon site : SEO technique, accessibilité et performance web |
 
 **Toute la famille [Saito](https://lucas-troteseil.fr/saito)**, gratuite et open source, dont 3 extensions publiées sur [WordPress.org](https://profiles.wordpress.org/lucastsl/) :
 
@@ -46,33 +46,33 @@ Je développe des boutiques en ligne et des extensions open source, avec trois p
 
 Projets de mon Master, en lien avec mon alternance e-commerce.
 
-| Projet | Outils | En bref |
-|---|---|---|
-| [**Prédiction de l'abandon de panier**](https://github.com/Lucas-tsl/dia-project) | Python, XGBoost, scikit-learn | Pipeline reproductible, XGBoost comparé à des modèles de référence. Données simulées, limites expliquées |
-| [**Performance des bases de données**](https://github.com/Lucas-tsl/database-performance-analysis) | PostgreSQL, MongoDB, SQL | Gros volumes, analyse des requêtes avec EXPLAIN, optimisation par index |
-| [**Analyse NLP**](https://github.com/Lucas-tsl/NLP_EXAM) | Python, NLP | Analyse d'un rapport IoT et d'un communiqué de crise, classification TECH / NON_TECH |
-| [**Traitement du signal audio**](https://github.com/Lucas-tsl/tsa-first-usecase) | Python, Librosa | Analyse fréquentielle de signaux audio |
+| Projet | En bref |
+|---|---|
+| [**Prédiction de l'abandon de panier**](https://github.com/Lucas-tsl/dia-project)<br><sub>Python, XGBoost, scikit-learn</sub> | Pipeline reproductible, XGBoost comparé à des modèles de référence. Données simulées, limites expliquées |
+| [**Performance des bases de données**](https://github.com/Lucas-tsl/database-performance-analysis)<br><sub>PostgreSQL, MongoDB, SQL</sub> | Gros volumes, analyse des requêtes avec EXPLAIN, optimisation par index |
+| [**Analyse NLP**](https://github.com/Lucas-tsl/NLP_EXAM)<br><sub>Python, NLP</sub> | Analyse d'un rapport IoT et d'un communiqué de crise, classification TECH / NON_TECH |
+| [**Traitement du signal audio**](https://github.com/Lucas-tsl/tsa-first-usecase)<br><sub>Python, Librosa</sub> | Analyse fréquentielle de signaux audio |
 
 ## Stack technique
 
 | Domaine | Outils |
 |---|---|
 | **Développement web** | <img src="assets/stack/php.svg" width="40" height="40" alt="PHP" title="PHP"> <img src="assets/stack/javascript.svg" width="40" height="40" alt="JavaScript" title="JavaScript"> <img src="assets/stack/typescript.svg" width="40" height="40" alt="TypeScript" title="TypeScript"> <img src="assets/stack/react.svg" width="40" height="40" alt="React" title="React"> <img src="assets/stack/nextdotjs.svg" width="40" height="40" alt="Next.js" title="Next.js"> <img src="assets/stack/nodedotjs.svg" width="40" height="40" alt="Node.js" title="Node.js"> <img src="assets/stack/html5.svg" width="40" height="40" alt="HTML" title="HTML"> <img src="assets/stack/css.svg" width="40" height="40" alt="CSS" title="CSS"> <img src="assets/stack/tailwindcss.svg" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS"> |
-| **E-commerce et CMS** | <img src="assets/stack/wordpress.svg" width="40" height="40" alt="WordPress" title="WordPress"> <img src="assets/stack/woocommerce.svg" width="40" height="40" alt="WooCommerce" title="WooCommerce"> <img src="assets/stack/prestashop.svg" width="40" height="40" alt="PrestaShop" title="PrestaShop"> <img src="assets/stack/shopify.svg" width="40" height="40" alt="Shopify" title="Shopify"> <img src="assets/stack/elementor.svg" width="40" height="40" alt="Elementor" title="Elementor"> |
+| **E-commerce et CMS** | <img src="assets/stack/wordpress.svg" width="40" height="40" alt="WordPress" title="WordPress"> <img src="assets/stack/prestashop.svg" width="40" height="40" alt="PrestaShop" title="PrestaShop"> <img src="assets/stack/shopify.svg" width="40" height="40" alt="Shopify" title="Shopify"> <img src="assets/stack/elementor.svg" width="40" height="40" alt="Elementor" title="Elementor"> |
 | **Bases de données** | <img src="assets/stack/mysql.svg" width="40" height="40" alt="MySQL" title="MySQL"> <img src="assets/stack/postgresql.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL"> <img src="assets/stack/mongodb.svg" width="40" height="40" alt="MongoDB" title="MongoDB"> <img src="assets/stack/prisma.svg" width="40" height="40" alt="Prisma" title="Prisma"> |
 | **Data et IA** | <img src="assets/stack/python.svg" width="40" height="40" alt="Python" title="Python"> <img src="assets/stack/scikitlearn.svg" width="40" height="40" alt="scikit-learn" title="scikit-learn"> <img src="assets/stack/claude.svg" width="40" height="40" alt="Claude" title="Claude"> <img src="assets/stack/githubcopilot.svg" width="40" height="40" alt="GitHub Copilot" title="GitHub Copilot"> |
 | **SEO et mesure** | <img src="assets/stack/googlesearchconsole.svg" width="40" height="40" alt="Google Search Console" title="Google Search Console"> <img src="assets/stack/googleanalytics.svg" width="40" height="40" alt="Google Analytics" title="Google Analytics"> <img src="assets/stack/googletagmanager.svg" width="40" height="40" alt="Google Tag Manager" title="Google Tag Manager"> |
 | **3D, design et outils** | <img src="assets/stack/threedotjs.svg" width="40" height="40" alt="Three.js" title="Three.js"> <img src="assets/stack/blender.svg" width="40" height="40" alt="Blender" title="Blender"> <img src="assets/stack/figma.svg" width="40" height="40" alt="Figma" title="Figma"> <img src="assets/stack/git.svg" width="40" height="40" alt="Git" title="Git"> <img src="assets/stack/github.svg" width="40" height="40" alt="GitHub" title="GitHub"> <img src="assets/stack/cloudflare.svg" width="40" height="40" alt="Cloudflare" title="Cloudflare"> |
 
-Et aussi : Divi, XGBoost, ChatGPT, prompt engineering, automatisation de workflows, accessibilité (WCAG), Merchant Center.<br>
+Et aussi : WooCommerce, Divi, XGBoost, ChatGPT, prompt engineering, automatisation de workflows, accessibilité (WCAG), Merchant Center.<br>
 Certifications : Google Analytics 4, Google Search Console, GitHub Copilot.
 
 ## Activité GitHub
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-lucastsl.vercel.app/api?username=lucas-tsl&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=10b981&icon_color=10b981&text_color=e4e4e7&locale=fr"><img src="https://github-readme-stats-lucastsl.vercel.app/api?username=lucas-tsl&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=047857&icon_color=047857&text_color=27272a&locale=fr" alt="Statistiques GitHub de Lucas-tsl"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-lucastsl.vercel.app/api/top-langs/?username=lucas-tsl&hide=html,jupyter%20notebook&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=10b981&icon_color=10b981&text_color=e4e4e7&locale=fr"><img src="https://github-readme-stats-lucastsl.vercel.app/api/top-langs/?username=lucas-tsl&hide=html,jupyter%20notebook&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=047857&icon_color=047857&text_color=27272a&locale=fr" alt="Langages les plus utilisés"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-lucastsl.vercel.app/api?username=lucas-tsl&show_icons=true&count_private=true&disable_animations=true&hide_border=true&bg_color=00000000&title_color=10b981&icon_color=10b981&text_color=e4e4e7&locale=fr"><img src="https://github-readme-stats-lucastsl.vercel.app/api?username=lucas-tsl&show_icons=true&count_private=true&disable_animations=true&hide_border=true&bg_color=00000000&title_color=047857&icon_color=047857&text_color=27272a&locale=fr" alt="Statistiques GitHub de Lucas-tsl"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-lucastsl.vercel.app/api/top-langs/?username=lucas-tsl&hide=html,jupyter%20notebook&layout=compact&langs_count=8&disable_animations=true&hide_border=true&bg_color=00000000&title_color=10b981&icon_color=10b981&text_color=e4e4e7&locale=fr"><img src="https://github-readme-stats-lucastsl.vercel.app/api/top-langs/?username=lucas-tsl&hide=html,jupyter%20notebook&layout=compact&langs_count=8&disable_animations=true&hide_border=true&bg_color=00000000&title_color=047857&icon_color=047857&text_color=27272a&locale=fr" alt="Langages les plus utilisés"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=lucas-tsl&hide_border=true&background=00000000&ring=10b981&fire=10b981&currStreakLabel=10b981&currStreakNum=e4e4e7&sideNums=e4e4e7&sideLabels=e4e4e7&dates=71717a&stroke=71717a&locale=fr"><img src="https://streak-stats.demolab.com/?user=lucas-tsl&hide_border=true&background=00000000&ring=047857&fire=047857&currStreakLabel=047857&currStreakNum=27272a&sideNums=27272a&sideLabels=27272a&dates=71717a&stroke=71717a&locale=fr" alt="Série de contributions GitHub"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=lucas-tsl&disable_animations=true&hide_border=true&background=00000000&ring=10b981&fire=10b981&currStreakLabel=10b981&currStreakNum=e4e4e7&sideNums=e4e4e7&sideLabels=e4e4e7&dates=71717a&stroke=71717a&locale=fr"><img src="https://streak-stats.demolab.com/?user=lucas-tsl&disable_animations=true&hide_border=true&background=00000000&ring=047857&fire=047857&currStreakLabel=047857&currStreakNum=27272a&sideNums=27272a&sideLabels=27272a&dates=71717a&stroke=71717a&locale=fr" alt="Série de contributions GitHub"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lucas-tsl/Lucas-tsl/output/github-contribution-grid-snake-dark.svg"><img src="https://raw.githubusercontent.com/Lucas-tsl/Lucas-tsl/output/github-contribution-grid-snake.svg" width="100%" alt="Un serpent parcourt la grille de contributions GitHub"></picture>
 
