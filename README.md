@@ -2,27 +2,29 @@
   <a href="https://lucas-troteseil.fr">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/banniere-sombre.webp">
-      <img src="assets/banniere-clair.webp" width="100%" alt="Lucas Troteseil, chef de projet Data / IA et développeur web, en équilibre sur une slackline verte. 29 projets déployés, 4 marques e-commerce, +40 % de trafic organique, 100/100 au score PageSpeed.">
+      <img src="assets/banniere-clair.webp" width="100%" alt="Lucas Troteseil, chef de projet Data / IA et développeur web, en équilibre sur une slackline verte. +40 % de trafic organique, plus de 400 fiches produits optimisées, 4 boutiques gérées, 3 extensions WordPress.">
     </picture>
   </a>
 </h1>
 
-Chef de projet Data & IA en alternance chez **Groupe NOVI**, à Bordeaux, et en **Master Data & IA** à Nexa Digital School. Je m'occupe du SEO technique, des Core Web Vitals, de l'accessibilité et de l'IA appliquée sur quatre boutiques en ligne : [Les Senteurs Gourmandes](https://lessenteursgourmandes.fr/), [Jozz Beauty](https://jozzbeauty.com/), [Pur Eden](https://pureden.fr/) et [Physiomins](https://www.physiomins.com/).
+<img src="assets/badges/focus.webp" height="32" alt="Focus : Data et IA, web et e-commerce"> <img src="assets/badges/cms.webp" height="32" alt="WordPress, PrestaShop, Shopify"> <img src="assets/badges/japonais.webp" height="32" alt="J'apprends le japonais">
 
-**Disponible pour des missions ciblées** : refonte, audit SEO, intégration de fonctionnalité, pipeline de données.<br>
-**En recherche de poste à partir de septembre 2027**, à la fin de mon Master, en hybride ou à distance.
+Je développe des boutiques en ligne et des extensions open source, avec trois priorités : la performance, le SEO et la conformité.
 
-[Mon portfolio](https://lucas-troteseil.fr) · [Mon CV](https://lucas-troteseil.fr/cv) · [LinkedIn](https://www.linkedin.com/in/lucas-tsl/) · [Me contacter](https://lucas-troteseil.fr/#contact)
+> Le développement, ce n'est pas une compétition de mémoire. C'est une capacité à résoudre des problèmes.
 
 <sub>**In English:** Data & AI project manager and e-commerce web developer based in Bordeaux, France (work-study at Groupe NOVI, Master's in Data & AI). I build online stores and open-source plugins focused on performance, SEO and compliance.</sub>
 
-## La ville du Groupe Novi
+## Sur quoi je travaille
 
-<p><a href="https://lucas-troteseil.fr/ville"><img src="assets/ville.webp" width="100%" alt="La place de la ville en 3D, le soir : une fontaine, des boutiques décorées pour Noël et une aurore boréale"></a></p>
+**Chez Groupe NOVI**, à Bordeaux, je suis chef de projet Data & IA en alternance : SEO technique, Core Web Vitals, accessibilité et IA appliquée sur quatre boutiques en ligne.
 
-Une ville en 3D dans le navigateur : on y visite les boutiques de quatre marques, on prend leurs vrais produits en main et on croise les autres visiteurs.
+<a href="https://lessenteursgourmandes.fr/"><img src="assets/badges/senteurs-gourmandes.webp" height="32" alt="Les Senteurs Gourmandes"></a> <a href="https://jozzbeauty.com/"><img src="assets/badges/jozz-beauty.webp" height="32" alt="Jozz Beauty"></a> <a href="https://pureden.fr/"><img src="assets/badges/pur-eden.webp" height="32" alt="Pur Eden"></a> <a href="https://www.physiomins.com/"><img src="assets/badges/physiomins.webp" height="32" alt="Physiomins"></a>
 
-**[Jouer](https://lucas-troteseil.fr/ville)** · [Lire l'étude du projet](https://lucas-troteseil.fr/projects/ville-groupe-novi)
+- **En open source :** la famille [Saito](https://lucas-troteseil.fr/saito), des extensions gratuites pour WordPress et PrestaShop.
+- **En Master Data & IA**, à Nexa Digital School : ma [thèse](https://lucas-troteseil.fr/master/these) sur la prédiction de l'abandon de panier en temps réel.
+- **Disponible pour des missions ciblées :** refonte, audit SEO, intégration de fonctionnalité, pipeline de données.
+- **En recherche de poste à partir de septembre 2027**, à la fin de mon Master, en hybride ou à distance.
 
 ## Projets phares
 
@@ -31,6 +33,7 @@ Une ville en 3D dans le navigateur : on y visite les boutiques de quatre marques
 | [**Saito Cache**](https://github.com/Lucas-tsl/saito-cache-prestashop) | PrestaShop 1.7 / 8 | Cache de pages complet et sans dépendance : temps de réponse divisé par 10 à 20 en production |
 | [**Saito AI Disclosure**](https://github.com/Lucas-tsl/saito-ai-disclosure) | WordPress, [PrestaShop](https://github.com/Lucas-tsl/saito-ai-disclosure-prestashop) | Signalement des contenus générés par IA : icônes officielles de l'UE, détection IPTC/C2PA, registre IA |
 | [**Saito Navi**](https://github.com/Lucas-tsl/saito-navi) | WordPress, [PrestaShop](https://github.com/Lucas-tsl/saito-navi-prestashop) | Bouton flottant : cookies (Consent Mode v2), accessibilité, mini-panier automatique |
+| [**La ville du Groupe Novi**](https://lucas-troteseil.fr/ville) | Three.js, Cloudflare | Jeu 3D multijoueur dans le navigateur : quatre boutiques à visiter et leurs vrais produits. [Le code](https://github.com/Lucas-tsl/portfolio-lucas/blob/main/docs/ville/README.md) |
 | [**Sequence Studio**](https://github.com/Lucas-tsl/sequence-studio) | Navigateur | Transforme une vidéo en séquence d'images WebP pour les animations au défilement |
 | [**Portfolio**](https://github.com/Lucas-tsl/portfolio-lucas) | Next.js 15, TypeScript | Mon site : SEO technique, accessibilité et performance web |
 
@@ -50,17 +53,28 @@ Projets de mon Master, en lien avec mon alternance e-commerce.
 | [**Analyse NLP**](https://github.com/Lucas-tsl/NLP_EXAM) | Python, NLP | Analyse d'un rapport IoT et d'un communiqué de crise, classification TECH / NON_TECH |
 | [**Traitement du signal audio**](https://github.com/Lucas-tsl/tsa-first-usecase) | Python, Librosa | Analyse fréquentielle de signaux audio |
 
-## Compétences
+## Stack technique
 
 | Domaine | Outils |
 |---|---|
-| Développement web | PHP, JavaScript, TypeScript, React, Next.js, Node.js, HTML, CSS, Tailwind CSS |
-| E-commerce et CMS | WordPress (Elementor, Divi, WooCommerce), PrestaShop, Shopify |
-| Bases de données | MySQL, PostgreSQL, MongoDB, Prisma |
-| Data et IA | Python, XGBoost, LLM (ChatGPT, Claude, GitHub Copilot), prompt engineering, automatisation |
-| SEO et marketing web | SEO technique, Core Web Vitals, accessibilité (WCAG), Analytics, Tag Manager, Search Console, Merchant Center |
+| **Développement web** | <img src="assets/stack/php.svg" width="40" height="40" alt="PHP" title="PHP"> <img src="assets/stack/javascript.svg" width="40" height="40" alt="JavaScript" title="JavaScript"> <img src="assets/stack/typescript.svg" width="40" height="40" alt="TypeScript" title="TypeScript"> <img src="assets/stack/react.svg" width="40" height="40" alt="React" title="React"> <img src="assets/stack/nextdotjs.svg" width="40" height="40" alt="Next.js" title="Next.js"> <img src="assets/stack/nodedotjs.svg" width="40" height="40" alt="Node.js" title="Node.js"> <img src="assets/stack/html5.svg" width="40" height="40" alt="HTML" title="HTML"> <img src="assets/stack/css.svg" width="40" height="40" alt="CSS" title="CSS"> <img src="assets/stack/tailwindcss.svg" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS"> |
+| **E-commerce et CMS** | <img src="assets/stack/wordpress.svg" width="40" height="40" alt="WordPress" title="WordPress"> <img src="assets/stack/woocommerce.svg" width="40" height="40" alt="WooCommerce" title="WooCommerce"> <img src="assets/stack/prestashop.svg" width="40" height="40" alt="PrestaShop" title="PrestaShop"> <img src="assets/stack/shopify.svg" width="40" height="40" alt="Shopify" title="Shopify"> <img src="assets/stack/elementor.svg" width="40" height="40" alt="Elementor" title="Elementor"> |
+| **Bases de données** | <img src="assets/stack/mysql.svg" width="40" height="40" alt="MySQL" title="MySQL"> <img src="assets/stack/postgresql.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL"> <img src="assets/stack/mongodb.svg" width="40" height="40" alt="MongoDB" title="MongoDB"> <img src="assets/stack/prisma.svg" width="40" height="40" alt="Prisma" title="Prisma"> |
+| **Data et IA** | <img src="assets/stack/python.svg" width="40" height="40" alt="Python" title="Python"> <img src="assets/stack/scikitlearn.svg" width="40" height="40" alt="scikit-learn" title="scikit-learn"> <img src="assets/stack/claude.svg" width="40" height="40" alt="Claude" title="Claude"> <img src="assets/stack/githubcopilot.svg" width="40" height="40" alt="GitHub Copilot" title="GitHub Copilot"> |
+| **SEO et mesure** | <img src="assets/stack/googlesearchconsole.svg" width="40" height="40" alt="Google Search Console" title="Google Search Console"> <img src="assets/stack/googleanalytics.svg" width="40" height="40" alt="Google Analytics" title="Google Analytics"> <img src="assets/stack/googletagmanager.svg" width="40" height="40" alt="Google Tag Manager" title="Google Tag Manager"> |
+| **3D, design et outils** | <img src="assets/stack/threedotjs.svg" width="40" height="40" alt="Three.js" title="Three.js"> <img src="assets/stack/blender.svg" width="40" height="40" alt="Blender" title="Blender"> <img src="assets/stack/figma.svg" width="40" height="40" alt="Figma" title="Figma"> <img src="assets/stack/git.svg" width="40" height="40" alt="Git" title="Git"> <img src="assets/stack/github.svg" width="40" height="40" alt="GitHub" title="GitHub"> <img src="assets/stack/cloudflare.svg" width="40" height="40" alt="Cloudflare" title="Cloudflare"> |
 
+Et aussi : Divi, XGBoost, ChatGPT, prompt engineering, automatisation de workflows, accessibilité (WCAG), Merchant Center.<br>
 Certifications : Google Analytics 4, Google Search Console, GitHub Copilot.
+
+## Activité GitHub
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-lucastsl.vercel.app/api?username=lucas-tsl&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=10b981&icon_color=10b981&text_color=e4e4e7&locale=fr"><img src="https://github-readme-stats-lucastsl.vercel.app/api?username=lucas-tsl&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=047857&icon_color=047857&text_color=27272a&locale=fr" alt="Statistiques GitHub de Lucas-tsl"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-lucastsl.vercel.app/api/top-langs/?username=lucas-tsl&hide=html,jupyter%20notebook&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=10b981&icon_color=10b981&text_color=e4e4e7&locale=fr"><img src="https://github-readme-stats-lucastsl.vercel.app/api/top-langs/?username=lucas-tsl&hide=html,jupyter%20notebook&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=047857&icon_color=047857&text_color=27272a&locale=fr" alt="Langages les plus utilisés"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=lucas-tsl&hide_border=true&background=00000000&ring=10b981&fire=10b981&currStreakLabel=10b981&currStreakNum=e4e4e7&sideNums=e4e4e7&sideLabels=e4e4e7&dates=71717a&stroke=71717a&locale=fr"><img src="https://streak-stats.demolab.com/?user=lucas-tsl&hide_border=true&background=00000000&ring=047857&fire=047857&currStreakLabel=047857&currStreakNum=27272a&sideNums=27272a&sideLabels=27272a&dates=71717a&stroke=71717a&locale=fr" alt="Série de contributions GitHub"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lucas-tsl/Lucas-tsl/output/github-contribution-grid-snake-dark.svg"><img src="https://raw.githubusercontent.com/Lucas-tsl/Lucas-tsl/output/github-contribution-grid-snake.svg" width="100%" alt="Un serpent parcourt la grille de contributions GitHub"></picture>
 
 ## Parcours
 
@@ -92,9 +106,9 @@ Autres expériences : Simulegal, start-up de formations juridiques (offres de ma
 
 Surf, escalade et slackline au grand air, japonais en autodidacte, jeux vidéo et montage vidéo.
 
-> Le développement, ce n'est pas une compétition de mémoire. C'est une capacité à résoudre des problèmes.
+## Me contacter
 
-<br>
+<a href="https://lucas-troteseil.fr"><img src="assets/badges/portfolio.webp" height="32" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/lucas-tsl/"><img src="assets/badges/linkedin.webp" height="32" alt="LinkedIn"></a> <a href="https://profiles.wordpress.org/lucastsl/"><img src="assets/badges/wordpress-org.webp" height="32" alt="WordPress.org"></a> <a href="mailto:contact@lucas-troteseil.fr"><img src="assets/badges/email.webp" height="32" alt="E-mail"></a>
 
 <p><img src="assets/sceau.png" width="56" alt="Sceau LT de Lucas Troteseil"></p>
 
