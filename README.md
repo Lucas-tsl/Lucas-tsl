@@ -33,9 +33,9 @@ Je développe des boutiques en ligne et des extensions open source, avec trois p
 | [**Saito Cache**](https://github.com/Lucas-tsl/saito-cache-prestashop)<br><sub>PrestaShop 1.7 / 8</sub> | Cache de pages complet et sans dépendance : temps de réponse divisé par 10 à 20 en production |
 | [**Saito AI Disclosure**](https://github.com/Lucas-tsl/saito-ai-disclosure)<br><sub>WordPress, [PrestaShop](https://github.com/Lucas-tsl/saito-ai-disclosure-prestashop)</sub> | Signalement des contenus générés par IA : icônes officielles de l'UE, détection IPTC/C2PA, registre IA |
 | [**Saito Navi**](https://github.com/Lucas-tsl/saito-navi)<br><sub>WordPress, [PrestaShop](https://github.com/Lucas-tsl/saito-navi-prestashop)</sub> | Bouton flottant : cookies (Consent Mode v2), accessibilité, mini-panier automatique |
-| [**La ville du Groupe Novi**](https://lucas-troteseil.fr/ville)<br><sub>Three.js, Cloudflare</sub> | Jeu 3D multijoueur dans le navigateur : quatre boutiques à visiter et leurs vrais produits. [Le code](https://github.com/Lucas-tsl/portfolio-lucas/blob/main/docs/ville/README.md) |
+| [**La ville du Groupe Novi**](https://lucas-troteseil.fr/ville)<br><sub>Three.js, Cloudflare</sub> | Jeu 3D multijoueur dans le navigateur : quatre boutiques à visiter, leurs vrais produits, et des vendeurs IA à qui l'on parle au micro. En français et [en anglais](https://lucas-troteseil.fr/ville/en/). [Le code](https://github.com/Lucas-tsl/portfolio-lucas/blob/main/docs/ville/README.md) |
 | [**Sequence Studio**](https://github.com/Lucas-tsl/sequence-studio)<br><sub>Navigateur</sub> | Transforme une vidéo en séquence d'images WebP pour les animations au défilement |
-| [**Portfolio**](https://github.com/Lucas-tsl/portfolio-lucas)<br><sub>Next.js 15, TypeScript</sub> | Mon site : SEO technique, accessibilité et performance web |
+| [**Portfolio**](https://github.com/Lucas-tsl/portfolio-lucas)<br><sub>Next.js 16, TypeScript</sub> | Mon site : SEO technique, accessibilité et performance web |
 
 **Toute la famille [Saito](https://lucas-troteseil.fr/saito)**, gratuite et open source, dont 3 extensions publiées sur [WordPress.org](https://profiles.wordpress.org/lucastsl/) :
 
