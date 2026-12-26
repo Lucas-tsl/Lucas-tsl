@@ -111,5 +111,3 @@ Surf, escalade et slackline au grand air, japonais en autodidacte, jeux vidéo e
 <a href="https://lucas-troteseil.fr"><img src="assets/badges/portfolio.webp" height="32" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/lucas-tsl/"><img src="assets/badges/linkedin.webp" height="32" alt="LinkedIn"></a> <a href="https://profiles.wordpress.org/lucastsl/"><img src="assets/badges/wordpress-org.webp" height="32" alt="WordPress.org"></a> <a href="mailto:contact@lucas-troteseil.fr"><img src="assets/badges/email.webp" height="32" alt="E-mail"></a>
 
 <p><img src="assets/sceau.png" width="56" alt="Sceau LT de Lucas Troteseil"></p>
-
-*Je signe ce que je fabrique.*
