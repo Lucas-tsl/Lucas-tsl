@@ -24,7 +24,7 @@ Je développe des boutiques en ligne et des extensions open source, avec trois p
 - **En open source :** la famille [Saito](https://lucas-troteseil.fr/saito), des extensions gratuites pour WordPress et PrestaShop.
 - **En Master Data & IA**, à Nexa Digital School : ma [thèse](https://lucas-troteseil.fr/master/these) sur la prédiction de l'abandon de panier en temps réel.
 - **Disponible pour des missions ciblées :** refonte, audit SEO, intégration de fonctionnalité, pipeline de données.
-- **En recherche de poste à partir de septembre 2027**, à la fin de mon Master, en hybride ou à distance.
+- **En recherche de poste à partir de novembre 2027**, à la fin de mon Master, en hybride ou à distance.
 
 ## Projets phares
 
