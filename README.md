@@ -30,6 +30,7 @@ Je développe des boutiques en ligne et des extensions open source, avec trois p
 
 | Projet | En bref |
 |---|---|
+| [**PictureApp**](projets/pictureapp#readme)<br><sub>Electron, WebGL2, ONNX</sub> | Éditeur photo pro local (Windows + Mac) avec IA : 17 styles appris sur 24 996 photos de pros, masques et calques automatiques, liaison chiffrée Mac-PC. [Dossier de rendu](projets/pictureapp#readme) |
 | [**Saito Cache**](https://github.com/Lucas-tsl/saito-cache-prestashop)<br><sub>PrestaShop 1.7 / 8</sub> | Cache de pages complet et sans dépendance : temps de réponse divisé par 10 à 20 en production |
 | [**Saito AI Disclosure**](https://github.com/Lucas-tsl/saito-ai-disclosure)<br><sub>WordPress, [PrestaShop](https://github.com/Lucas-tsl/saito-ai-disclosure-prestashop)</sub> | Signalement des contenus générés par IA : icônes officielles de l'UE, détection IPTC/C2PA, registre IA |
 | [**Saito Navi**](https://github.com/Lucas-tsl/saito-navi)<br><sub>WordPress, [PrestaShop](https://github.com/Lucas-tsl/saito-navi-prestashop)</sub> | Bouton flottant : cookies (Consent Mode v2), accessibilité, mini-panier automatique |
@@ -41,6 +42,8 @@ Je développe des boutiques en ligne et des extensions open source, avec trois p
 
 - WordPress et WooCommerce : [Swatches](https://github.com/Lucas-tsl/saito-swatches), [Mini-cart](https://github.com/Lucas-tsl/saito-mini-cart), [FAQ](https://github.com/Lucas-tsl/saito-faq), [Store locator](https://github.com/Lucas-tsl/saito-store-locator), [Calendar event](https://github.com/Lucas-tsl/saito-calendar-event)
 - PrestaShop : [Top Bar](https://github.com/Lucas-tsl/saito-topbar-prestashop), une barre défilante pour les avis et les promos
+
+Et un aperçu de mes **dépôts privés** (projets personnels, alternance, missions) : [la page de présentation](projets#readme).
 
 ## Data & IA
 
