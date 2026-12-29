@@ -33,9 +33,7 @@ La même photo dans les 17 styles, appliqués automatiquement par le modèle :
 
 ![Styles sur une photo de montagne](./images/styles-montagne.jpg)
 
-Sur un portrait, la peau est protégée automatiquement (détection des visages) :
-
-![Styles sur un portrait](./images/styles-portrait.jpg)
+Sur un portrait, la peau est protégée automatiquement (détection des visages).
 
 ## Avant / après (retouche automatique)
 
