@@ -37,7 +37,13 @@ Sur un portrait, la peau est protégée automatiquement (détection des visages)
 
 ## Avant / après (retouche automatique)
 
-![Avant après](./images/avant-apres.jpg)
+![Avant après : slackline en montagne](./images/avant-apres-DSC09701.jpg)
+
+![Avant après : portrait surf](./images/avant-apres-_DSC0382.jpg)
+
+![Avant après : lac de montagne](./images/avant-apres-IMG_2338.jpg)
+
+![Avant après : vallée au couchant](./images/avant-apres-DSC09712.jpg)
 
 ## Masques et calques
 
