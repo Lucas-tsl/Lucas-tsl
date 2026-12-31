@@ -2,7 +2,7 @@
   <a href="https://lucas-troteseil.fr">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/banniere-sombre.webp">
-      <img src="assets/banniere-clair.webp" width="100%" alt="Lucas Troteseil, chef de projet Data / IA et développeur web, en équilibre sur une slackline verte. +40 % de trafic organique, plus de 400 fiches produits optimisées, 4 boutiques gérées, 3 extensions WordPress.">
+      <img src="assets/banniere-clair.webp" width="100%" alt="Lucas Troteseil, chef de projet Data / IA et développeur web, en équilibre sur une slackline verte. +40 % de trafic organique, plus de 400 fiches produits optimisées, 4 boutiques gérées, 4 extensions WordPress.">
     </picture>
   </a>
 </h1>
@@ -38,9 +38,9 @@ Je développe des boutiques en ligne et des extensions open source, avec trois p
 | [**Sequence Studio**](https://github.com/Lucas-tsl/sequence-studio)<br><sub>Navigateur</sub> | Transforme une vidéo en séquence d'images WebP pour les animations au défilement |
 | [**Portfolio**](https://github.com/Lucas-tsl/portfolio-lucas)<br><sub>Next.js 16, TypeScript</sub> | Mon site : SEO technique, accessibilité et performance web |
 
-**Toute la famille [Saito](https://lucas-troteseil.fr/saito)**, gratuite et open source, dont 3 extensions publiées sur [WordPress.org](https://profiles.wordpress.org/lucastsl/) :
+**Toute la famille [Saito](https://lucas-troteseil.fr/saito)**, gratuite et open source, dont 4 extensions publiées sur [WordPress.org](https://profiles.wordpress.org/lucastsl/) :
 
-- WordPress et WooCommerce : [Swatches](https://github.com/Lucas-tsl/saito-swatches), [Mini-cart](https://github.com/Lucas-tsl/saito-mini-cart), [FAQ](https://github.com/Lucas-tsl/saito-faq), [Store locator](https://github.com/Lucas-tsl/saito-store-locator), [Calendar event](https://github.com/Lucas-tsl/saito-calendar-event)
+- WordPress et WooCommerce : [Try-On](https://github.com/Lucas-tsl/saito-try-on), [Swatches](https://github.com/Lucas-tsl/saito-swatches), [Mini-cart](https://github.com/Lucas-tsl/saito-mini-cart), [FAQ](https://github.com/Lucas-tsl/saito-faq), [Store locator](https://github.com/Lucas-tsl/saito-store-locator), [Calendar event](https://github.com/Lucas-tsl/saito-calendar-event)
 - PrestaShop : [Top Bar](https://github.com/Lucas-tsl/saito-topbar-prestashop), une barre défilante pour les avis et les promos
 
 Et un aperçu de mes **dépôts privés** (projets personnels, alternance, missions) : [la page de présentation](projets#readme).
