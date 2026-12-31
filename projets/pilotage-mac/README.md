@@ -50,7 +50,7 @@ Les tests se connectent à un faux PC (vrai serveur SSH, PowerShell et fausse co
 
 ## Où en est le projet
 
-Version 0.11.1 (décembre 2026).
+Version 0.12.0 (décembre 2026).
 
 ## Pour aller plus loin
 
