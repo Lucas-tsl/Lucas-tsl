@@ -111,6 +111,6 @@ Surf, escalade et slackline au grand air, japonais en autodidacte, jeux vidéo e
 
 ## Me contacter
 
-<a href="https://lucas-troteseil.fr"><img src="assets/badges/portfolio.webp" height="32" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/lucas-tsl/"><img src="assets/badges/linkedin.webp" height="32" alt="LinkedIn"></a> <a href="https://profiles.wordpress.org/lucastsl/"><img src="assets/badges/wordpress-org.webp" height="32" alt="WordPress.org"></a> <a href="mailto:contact@lucas-troteseil.fr"><img src="assets/badges/email.webp" height="32" alt="E-mail"></a>
+<a href="https://lucas-troteseil.fr"><img src="assets/badges/portfolio.webp" height="32" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/lucas-tsl/"><img src="assets/badges/linkedin.webp" height="32" alt="LinkedIn"></a> <a href="https://profiles.wordpress.org/lucastsl/"><img src="assets/badges/wordpress-org.webp" height="32" alt="WordPress.org"></a> <a href="mailto:contact@lucas-troteseil.fr"><img src="assets/badges/email.webp" height="32" alt="E-mail"></a> <a href="https://buymeacoffee.com/lucastsl"><img src="assets/badges/cafe.webp" height="32" alt="Offrir un café"></a>
 
 <p><img src="assets/sceau.png" width="56" alt="Sceau LT de Lucas Troteseil"></p>
